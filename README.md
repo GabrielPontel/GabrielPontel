@@ -30,4 +30,4 @@ Das disciplinas também ficaram [POO em Java](https://github.com/GabrielPontel/P
 
 ## Ferramentas
 
-Programo principalmente em C, C++, Java e Python, e uso TypeScript no front. No back-end trabalho com Spring Boot e Node.js, PostgreSQL e MySQL, e já usei gRPC e SOAP. Em embarcados, ESP32 com Arduino/C++.
+**Linguagens:** C, C++, Java, Python e TypeScript · **Back-end:** Spring Boot, Node.js, PostgreSQL, MySQL, gRPC e SOAP · **Embarcados:** ESP32 com Arduino/C++
